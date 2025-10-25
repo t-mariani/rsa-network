@@ -78,6 +78,8 @@ Note : here Eve isn't able to decrypt the message because she has not the right 
   - Pollard's Rho Algorithm
   - And other to come ! 
 
+![Streamlit](screenshots/cracking.png "Cracking")
+
 
 
 ## 🔮 Next Goals & Roadmap
