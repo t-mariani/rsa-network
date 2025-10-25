@@ -1,0 +1,15 @@
+[workspace]
+authors = ["Tom Mariani <tom.mariani.dev@gmail.com>"]
+channels = ["conda-forge"]
+name = "crypto"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+visualization="streamlit run visualization.py"
+
+[dependencies]
+numpy = ">=2.3.3,<3"
+ipykernel = ">=6.30.1,<7"
+sympy = ">=1.14.0,<2"
+streamlit = ">=1.50.0,<2"
